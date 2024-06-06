@@ -52,7 +52,7 @@ The [`main_seg.py`](main_seg.py) script is used to train semantic segmentation m
 - `python main_seg.py fit --config ./configs/swin.yaml`
 - `python main_seg.py fit --config ./configs/convnext.yaml`
 
-We implement Mask2Former using detectron2 pipeline and use [the official codebase](https://github.com/facebookresearch/Mask2Former) with the SwinT backbone. You can play with it [here](https://github.com/apple2373/wbcattplus/blob/main/Mask2Former/README.md).
+We implement Mask2Former using detectron2 pipeline and use [the official codebase](https://github.com/facebookresearch/Mask2Former) with the SwinT backbone. You can play with it [here](https://github.com/apple2373/wbcattplus/Mask2Former/README.md).
 
 To test the trained model, use the following command:
 - `python main_seg.py test --ckpt_path <path-to-the-checkpoint> --config ./configs/fcn.yaml`
