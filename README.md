@@ -97,7 +97,6 @@ The aggregation layer can be changed as follows:
 
 
 ## Reference
-## Reference
 If you find this code/data useful, please consider to cide: 
 ### Journal Version (this repository)
 - Satoshi Tsutsui, Winnie Pang, Shuting He, and Bihan Wen, “WBCAtt+: Fine-Grained Pixel-Level Morphological Annotations for White Blood Cell Images,” *Medical Image Analysis*, 2026.
