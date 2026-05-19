@@ -1,0 +1,115 @@
+# lightning.pytorch==2.2.1
+seed_everything: 123
+trainer:
+  accelerator: gpu
+  strategy: auto
+  devices: '1'
+  num_nodes: 1
+  precision: 16-mixed
+  logger:
+    class_path: lightning.pytorch.loggers.TensorBoardLogger
+    init_args:
+      save_dir: experiments
+      name: fcn
+      version: null
+      log_graph: false
+      default_hp_metric: true
+      prefix: ''
+      sub_dir: null
+      comment: ''
+      purge_step: null
+      max_queue: 10
+      flush_secs: 120
+      filename_suffix: ''
+  callbacks: null
+  fast_dev_run: false
+  max_epochs: 40
+  min_epochs: null
+  max_steps: -1
+  min_steps: null
+  max_time: null
+  limit_train_batches: null
+  limit_val_batches: null
+  limit_test_batches: null
+  limit_predict_batches: null
+  overfit_batches: 0.0
+  val_check_interval: null
+  check_val_every_n_epoch: 1
+  num_sanity_val_steps: 0
+  log_every_n_steps: null
+  enable_checkpointing: null
+  enable_progress_bar: null
+  enable_model_summary: null
+  accumulate_grad_batches: 1
+  gradient_clip_val: null
+  gradient_clip_algorithm: null
+  deterministic: warn
+  benchmark: null
+  inference_mode: true
+  use_distributed_sampler: true
+  profiler: null
+  detect_anomaly: false
+  barebones: false
+  plugins: null
+  sync_batchnorm: false
+  reload_dataloaders_every_n_epochs: 0
+  default_root_dir: null
+model:
+  modelname: mmseg
+  config_url: https://github.com/open-mmlab/mmsegmentation/blob/main/configs/fcn/fcn_r50-d8_4xb4-160k_ade20k-512x512.py
+  checkpoint_url: https://download.openmmlab.com/mmsegmentation/v0.5/fcn/fcn_r50-d8_512x512_160k_ade20k/fcn_r50-d8_512x512_160k_ade20k_20200615_100713-4edbc3b4.pth
+  upsample_in: false
+  upsample_out: 8
+  align_corners: true
+  freezebn: false
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  label_smoothing: 0.1
+  num_classes: 6
+data:
+  image_dir: ./data/PBC/pbcseg_final_v1
+  dataset_csv: ./dataset_txt/pbc_attr_v1_ccrop_all.csv
+  batch_size: 32
+  workers: 4
+checkpoint:
+  dirpath: null
+  filename: '{epoch}-{val_loss:.2f}-{val_miou:.2f}'
+  monitor: val_miou
+  verbose: false
+  save_last: null
+  save_top_k: 1
+  save_weights_only: false
+  mode: max
+  auto_insert_metric_name: true
+  every_n_train_steps: null
+  train_time_interval: null
+  every_n_epochs: null
+  save_on_train_epoch_end: null
+  enable_version_counter: true
+lr_monitor:
+  logging_interval: epoch
+  log_momentum: false
+  log_weight_decay: false
+ckpt_path: null
+optimizer:
+  class_path: torch.optim.AdamW
+  init_args:
+    lr: 0.0001
+    betas:
+    - 0.9
+    - 0.999
+    eps: 1.0e-08
+    weight_decay: 0.01
+    amsgrad: false
+    maximize: false
+    foreach: null
+    capturable: false
+    differentiable: false
+    fused: null
+lr_scheduler:
+  class_path: torch.optim.lr_scheduler.CosineAnnealingLR
+  init_args:
+    T_max: 40
+    eta_min: 0.0
+    last_epoch: -1
+    verbose: deprecated

@@ -4,10 +4,8 @@ Satoshi Tsutsui, Winnie Pang, Shuting He, and Bihan Wen, “WBCAtt+: Fine-Graine
 
 ## Dataset
 ### Images and Segmentation Maps
-- Download `pbcseg_final_v1.tar.gz` and put into [data/PBC](./data/PBC).
-    - [Dropbox](https://www.dropbox.com/scl/fi/eye7ieyrivo3zuq4qclf0/pbcseg_final_v1.tar.gz?rlkey=q0wafulgda6mszlqgpoohxvtd&st=c9n6ywik&dl=0)
-    - [OneDrive](https://1drv.ms/u/c/ecf6bda3da75ff6f/EWQAtXjZSX9OlR3nqhNEgFgBtynjlKCRALspWyR19KvAfg?e=YmI2n9)
-    - Md5hash: `7de377a285e1effe474cef1c97113777`
+- Download `pbcseg_final_v1.tar` and put into [data/PBC](./data/PBC).
+    - HuggingFace: [https://huggingface.co/datasets/apple2373/wbcattplus/blob/main/pbcseg_final_v1.tar](https://huggingface.co/datasets/apple2373/wbcattplus/blob/main/pbcseg_final_v1.tar)
 - See [`pbcseg_final_v1_viz.ipynb`](./data/PBC/pbcseg_final_v1_viz.ipynb) for sample code to visualize segmentation masks.
 - Examples:
 ![Seg Overview](./data/overview-seg.jpg)  
