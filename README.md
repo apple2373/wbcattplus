@@ -100,7 +100,7 @@ The aggregation layer can be changed as follows:
 If you find this code/data useful, please consider to cide: 
 ### Journal Version (this repository)
 - Satoshi Tsutsui, Winnie Pang, Shuting He, and Bihan Wen, “WBCAtt+: Fine-Grained Pixel-Level Morphological Annotations for White Blood Cell Images,” *Medical Image Analysis*, 2026.
-- *Arxiv*: [https://arxiv.org/abs/TBD](https://arxiv.org/abs/TBD)
+- *Arxiv*: [http://arxiv.org/abs/2605.19692](http://arxiv.org/abs/2605.19692)
 - *Abstract*: The microscopic examination of white blood cells (WBCs) plays a fundamental role in pathology and is essential for diagnosing blood disorders such as leukemia and anemia. To support further research on WBC images, multiple datasets have been proposed. However, they mainly annotate cell categories, and lack detailed morphological characteristics that pathologists use to explain their interpretations of cells. To address this gap, we introduce WBCAtt+, a novel dataset of WBC images densely annotated with 11 morphological attributes and five pixel-level cell components. With 113k image-level labels and 10k segmentation maps, WBCAtt+ is the first to provide comprehensive annotations for WBC images. Leveraging this dataset, we provide baseline models for attribute recognition and semantic segmentation. We also design an attribute recognition model to incorporate compositional structure of cells, further improving the recognition performance. Lastly, we showcase various applications enabled by our dataset, such as explainable AI models, including counterfactual example generation. The dataset and code are publicly available.
 
 ```
