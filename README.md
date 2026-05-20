@@ -2,6 +2,8 @@
 
 Satoshi Tsutsui, Winnie Pang, Shuting He, and Bihan Wen, “WBCAtt+: Fine-Grained Pixel-Level Morphological Annotations for White Blood Cell Images,” *Medical Image Analysis*, 2026.
 
+NOTE: If you simply want to use a pretrained WBC segmentation model trained on our dataset, please check this repository: [https://github.com/apple2373/wbcsegmentor ](https://github.com/apple2373/wbcsegmentor)
+
 ## Dataset
 ### Images and Segmentation Maps
 - Download `pbcseg_final_v1.tar` and put into [data/PBC](./data/PBC).
@@ -97,7 +99,7 @@ The aggregation layer can be changed as follows:
 
 
 ## Reference
-If you find this code/data useful, please consider to cide: 
+If you find this code/data useful, please consider to cite: 
 ### Journal Version (this repository)
 - Satoshi Tsutsui, Winnie Pang, Shuting He, and Bihan Wen, “WBCAtt+: Fine-Grained Pixel-Level Morphological Annotations for White Blood Cell Images,” *Medical Image Analysis*, 2026.
 - *Arxiv*: [http://arxiv.org/abs/2605.19692](http://arxiv.org/abs/2605.19692)
